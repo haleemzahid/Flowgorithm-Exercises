@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="exp1" type="Integer" array="False" size="" />
+            <declare name="exp2" type="Integer" array="False" size="" />
+            <output expression="&quot;Enter the first experience (in years):&quot;" />
+            <input variable="exp1" />
+            <output expression="&quot;Enter the second experience (in years):&quot;" />
+            <input variable="exp2" />
+            <if expression="exp1 &gt; exp2">
+                <then>
+                    <output expression="&quot;The first person has more experience.&quot;" />
+                </then>
+                <else>
+                    <if expression="exp1 &lt; exp2">
+                        <then>
+                            <output expression="&quot;The second person has more experience.&quot;" />
+                        </then>
+                        <else>
+                            <output expression="&quot;Both have the same experience.&quot;" />
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

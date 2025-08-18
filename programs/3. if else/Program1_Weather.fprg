@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="temperature" type="Integer" array="False" size="" />
+            <output expression="&quot;Enter the temperature in Celsius:&quot;" />
+            <input variable="temperature" />
+            <if expression="temperature &gt;= 30">
+                <then>
+                    <output expression="&quot;It's a hot day! Stay hydrated.&quot;" />
+                </then>
+                <else>
+                    <output expression="&quot;It's a cool day! Enjoy the breeze.&quot;" />
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

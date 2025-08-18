@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="drink" type="String" array="False" size="" />
+            <output expression="&quot;Do you prefer Tea or Coffee?&quot;" />
+            <input variable="drink" />
+            <if expression="drink == &quot;Tea&quot;">
+                <then>
+                    <output expression="&quot;Tea is so refreshing!&quot;" />
+                </then>
+                <else>
+                    <output expression="&quot;Coffee is so energizing!&quot;" />
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

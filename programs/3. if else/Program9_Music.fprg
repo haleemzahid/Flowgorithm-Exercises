@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="music" type="String" array="False" size="" />
+            <output expression="&quot;Do you like Pop or Classical music?&quot;" />
+            <input variable="music" />
+            <if expression="music == &quot;Pop&quot;">
+                <then>
+                    <output expression="&quot;Pop music is so energetic!&quot;" />
+                </then>
+                <else>
+                    <output expression="&quot;Classical music is so soothing!&quot;" />
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

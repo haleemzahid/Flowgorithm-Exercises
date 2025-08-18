@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="hobby" type="String" array="False" size="" />
+            <output expression="&quot;Do you prefer Reading or Gaming?&quot;" />
+            <input variable="hobby" />
+            <if expression="hobby == &quot;Reading&quot;">
+                <then>
+                    <output expression="&quot;Books are a window to the world!&quot;" />
+                </then>
+                <else>
+                    <output expression="&quot;Gaming is so much fun!&quot;" />
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

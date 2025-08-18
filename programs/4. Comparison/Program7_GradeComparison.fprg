@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="grade1" type="Integer" array="False" size="" />
+            <declare name="grade2" type="Integer" array="False" size="" />
+            <output expression="&quot;Enter the first grade:&quot;" />
+            <input variable="grade1" />
+            <output expression="&quot;Enter the second grade:&quot;" />
+            <input variable="grade2" />
+            <if expression="grade1 &gt; grade2">
+                <then>
+                    <output expression="&quot;The first grade is higher.&quot;" />
+                </then>
+                <else>
+                    <if expression="grade1 &lt; grade2">
+                        <then>
+                            <output expression="&quot;The second grade is higher.&quot;" />
+                        </then>
+                        <else>
+                            <output expression="&quot;Both grades are equal.&quot;" />
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

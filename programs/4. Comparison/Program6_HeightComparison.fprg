@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="height1" type="Integer" array="False" size="" />
+            <declare name="height2" type="Integer" array="False" size="" />
+            <output expression="&quot;Enter the first height (in cm):&quot;" />
+            <input variable="height1" />
+            <output expression="&quot;Enter the second height (in cm):&quot;" />
+            <input variable="height2" />
+            <if expression="height1 &gt; height2">
+                <then>
+                    <output expression="&quot;The first person is taller.&quot;" />
+                </then>
+                <else>
+                    <if expression="height1 &lt; height2">
+                        <then>
+                            <output expression="&quot;The second person is taller.&quot;" />
+                        </then>
+                        <else>
+                            <output expression="&quot;Both are of the same height.&quot;" />
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

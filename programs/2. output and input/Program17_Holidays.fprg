@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="favoriteHoliday, holidayActivity, holidayFood" type="String" array="False" size="" />
+            <output expression="&quot;What is your favorite holiday?&quot;" newline="True" />
+            <input variable="favoriteHoliday" />
+            <output expression="&quot;What is your favorite holiday activity?&quot;" newline="True" />
+            <input variable="holidayActivity" />
+            <output expression="&quot;What is your favorite holiday food?&quot;" newline="True" />
+            <input variable="holidayFood" />
+            <output expression="&quot;Here is the data you provided:&quot;" newline="True" />
+            <output expression="&quot;Favorite Holiday: &quot; + favoriteHoliday" newline="True" />
+            <output expression="&quot;Holiday Activity: &quot; + holidayActivity" newline="True" />
+            <output expression="&quot;Holiday Food: &quot; + holidayFood" newline="True" />
+        </body>
+    </function>
+</flowgorithm>

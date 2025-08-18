@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="genre" type="String" array="False" size="" />
+            <output expression="&quot;Enter your favorite movie genre (Action/Comedy):&quot;" />
+            <input variable="genre" />
+            <if expression="genre == &quot;Action&quot;">
+                <then>
+                    <output expression="&quot;Action movies are thrilling!&quot;" />
+                </then>
+                <else>
+                    <output expression="&quot;Comedy movies are so much fun!&quot;" />
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

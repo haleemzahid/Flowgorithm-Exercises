@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="day" type="String" array="False" size="" />
+            <output expression="&quot;Enter the day of the week:&quot;" />
+            <input variable="day" />
+            <if expression="day == &quot;Saturday&quot; or day == &quot;Sunday&quot;">
+                <then>
+                    <output expression="&quot;Yay! It's the weekend. Time to relax!&quot;" />
+                </then>
+                <else>
+                    <output expression="&quot;It's a weekday. Keep working hard!&quot;" />
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

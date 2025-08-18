@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="age1" type="Integer" array="False" size="" />
+            <declare name="age2" type="Integer" array="False" size="" />
+            <output expression="&quot;Enter the first age:&quot;" />
+            <input variable="age1" />
+            <output expression="&quot;Enter the second age:&quot;" />
+            <input variable="age2" />
+            <if expression="age1 &gt; age2">
+                <then>
+                    <output expression="&quot;The first person is older.&quot;" />
+                </then>
+                <else>
+                    <if expression="age1 &lt; age2">
+                        <then>
+                            <output expression="&quot;The second person is older.&quot;" />
+                        </then>
+                        <else>
+                            <output expression="&quot;Both are of the same age.&quot;" />
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="budget" type="Integer" array="False" size="" />
+            <declare name="expense" type="Integer" array="False" size="" />
+            <output expression="&quot;Enter your budget (in PKR):&quot;" />
+            <input variable="budget" />
+            <output expression="&quot;Enter your expense (in PKR):&quot;" />
+            <input variable="expense" />
+            <if expression="expense &gt; budget">
+                <then>
+                    <output expression="&quot;You are over budget!&quot;" />
+                </then>
+                <else>
+                    <output expression="&quot;You are within budget.&quot;" />
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

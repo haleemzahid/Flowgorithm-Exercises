@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="favoriteAuthor, favoriteGenre, lastBookRead" type="String" array="False" size="" />
+            <output expression="&quot;Who is your favorite author?&quot;" newline="True" />
+            <input variable="favoriteAuthor" />
+            <output expression="&quot;What is your favorite book genre?&quot;" newline="True" />
+            <input variable="favoriteGenre" />
+            <output expression="&quot;What was the last book you read?&quot;" newline="True" />
+            <input variable="lastBookRead" />
+            <output expression="&quot;Here is the data you provided:&quot;" newline="True" />
+            <output expression="&quot;Favorite Author: &quot; + favoriteAuthor" newline="True" />
+            <output expression="&quot;Favorite Genre: &quot; + favoriteGenre" newline="True" />
+            <output expression="&quot;Last Book Read: &quot; + lastBookRead" newline="True" />
+        </body>
+    </function>
+</flowgorithm>

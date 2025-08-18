@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="weather" type="String" array="False" size="" />
+            <output expression="&quot;Do you like Rainy or Sunny weather?&quot;" />
+            <input variable="weather" />
+            <if expression="weather == &quot;Rainy&quot;">
+                <then>
+                    <output expression="&quot;Rainy days are so cozy!&quot;" />
+                </then>
+                <else>
+                    <output expression="&quot;Sunny days are so cheerful!&quot;" />
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

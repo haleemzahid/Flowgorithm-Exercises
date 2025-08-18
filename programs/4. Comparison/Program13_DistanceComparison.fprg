@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="distance1" type="Integer" array="False" size="" />
+            <declare name="distance2" type="Integer" array="False" size="" />
+            <output expression="&quot;Enter the first distance (in km):&quot;" />
+            <input variable="distance1" />
+            <output expression="&quot;Enter the second distance (in km):&quot;" />
+            <input variable="distance2" />
+            <if expression="distance1 &gt; distance2">
+                <then>
+                    <output expression="&quot;The first distance is longer.&quot;" />
+                </then>
+                <else>
+                    <if expression="distance1 &lt; distance2">
+                        <then>
+                            <output expression="&quot;The second distance is longer.&quot;" />
+                        </then>
+                        <else>
+                            <output expression="&quot;Both distances are equal.&quot;" />
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

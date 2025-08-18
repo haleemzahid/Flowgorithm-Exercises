@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="num1" type="Integer" array="False" size="" />
+            <declare name="num2" type="Integer" array="False" size="" />
+            <output expression="&quot;Enter the first number:&quot;" />
+            <input variable="num1" />
+            <output expression="&quot;Enter the second number:&quot;" />
+            <input variable="num2" />
+            <if expression="num1 &gt; num2">
+                <then>
+                    <output expression="&quot;The first number is greater than the second number.&quot;" />
+                </then>
+                <else>
+                    <if expression="num1 &lt; num2">
+                        <then>
+                            <output expression="&quot;The first number is less than the second number.&quot;" />
+                        </then>
+                        <else>
+                            <output expression="&quot;Both numbers are equal.&quot;" />
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

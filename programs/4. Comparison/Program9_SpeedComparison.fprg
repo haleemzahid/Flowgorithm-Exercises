@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="speed1" type="Integer" array="False" size="" />
+            <declare name="speed2" type="Integer" array="False" size="" />
+            <output expression="&quot;Enter the first speed (in km/h):&quot;" />
+            <input variable="speed1" />
+            <output expression="&quot;Enter the second speed (in km/h):&quot;" />
+            <input variable="speed2" />
+            <if expression="speed1 &gt; speed2">
+                <then>
+                    <output expression="&quot;The first speed is faster.&quot;" />
+                </then>
+                <else>
+                    <if expression="speed1 &lt; speed2">
+                        <then>
+                            <output expression="&quot;The second speed is faster.&quot;" />
+                        </then>
+                        <else>
+                            <output expression="&quot;Both speeds are equal.&quot;" />
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

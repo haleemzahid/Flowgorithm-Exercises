@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="speed" type="Integer" array="False" size="" />
+            <output expression="&quot;Enter your internet speed (in Mbps):&quot;" />
+            <input variable="speed" />
+            <if expression="speed &gt;= 50">
+                <then>
+                    <output expression="&quot;You have a fast internet connection!&quot;" />
+                </then>
+                <else>
+                    <output expression="&quot;Your internet connection is slow.&quot;" />
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

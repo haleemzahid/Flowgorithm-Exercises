@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="sport" type="String" array="False" size="" />
+            <output expression="&quot;Enter your favorite sport (Cricket/Football):&quot;" />
+            <input variable="sport" />
+            <if expression="sport == &quot;Cricket&quot;">
+                <then>
+                    <output expression="&quot;Cricket is the heartbeat of Pakistan!&quot;" />
+                </then>
+                <else>
+                    <output expression="&quot;Football is globally loved!&quot;" />
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

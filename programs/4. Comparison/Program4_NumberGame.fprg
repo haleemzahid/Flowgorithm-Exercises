@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="guess" type="Integer" array="False" size="" />
+            <declare name="secret" type="Integer" array="False" size="" />
+            <assign variable="secret" expression="7" />
+            <output expression="&quot;Guess the secret number (1-10):&quot;" />
+            <input variable="guess" />
+            <if expression="guess == secret">
+                <then>
+                    <output expression="&quot;Congratulations! You guessed it right.&quot;" />
+                </then>
+                <else>
+                    <if expression="guess &gt; secret">
+                        <then>
+                            <output expression="&quot;Too high! Try again.&quot;" />
+                        </then>
+                        <else>
+                            <output expression="&quot;Too low! Try again.&quot;" />
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

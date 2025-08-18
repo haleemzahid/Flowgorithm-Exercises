@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <output expression="&quot;The future belongs to those who believe in the beauty of their dreams.&quot;" />
+        </body>
+    </function>
+</flowgorithm>

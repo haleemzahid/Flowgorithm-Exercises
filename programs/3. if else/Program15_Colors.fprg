@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="color" type="String" array="False" size="" />
+            <output expression="&quot;Do you like Blue or Red?&quot;" />
+            <input variable="color" />
+            <if expression="color == &quot;Blue&quot;">
+                <then>
+                    <output expression="&quot;Blue is so calming!&quot;" />
+                </then>
+                <else>
+                    <output expression="&quot;Red is so vibrant!&quot;" />
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="entertainment" type="String" array="False" size="" />
+            <output expression="&quot;Do you prefer Movies or TV Shows?&quot;" />
+            <input variable="entertainment" />
+            <if expression="entertainment == &quot;Movies&quot;">
+                <then>
+                    <output expression="&quot;Movies are so immersive!&quot;" />
+                </then>
+                <else>
+                    <output expression="&quot;TV Shows are so engaging!&quot;" />
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

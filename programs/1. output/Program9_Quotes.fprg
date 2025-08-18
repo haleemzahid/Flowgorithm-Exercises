@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <output expression="&quot;In the middle of every difficulty lies opportunity.&quot;" />
+        </body>
+    </function>
+</flowgorithm>

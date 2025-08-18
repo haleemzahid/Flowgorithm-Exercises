@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="season" type="String" array="False" size="" />
+            <output expression="&quot;Do you prefer Summer or Winter?&quot;" />
+            <input variable="season" />
+            <if expression="season == &quot;Summer&quot;">
+                <then>
+                    <output expression="&quot;Summer is perfect for mangoes!&quot;" />
+                </then>
+                <else>
+                    <output expression="&quot;Winter is great for cozy blankets!&quot;" />
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

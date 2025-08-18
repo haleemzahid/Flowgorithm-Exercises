@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="temp1" type="Integer" array="False" size="" />
+            <declare name="temp2" type="Integer" array="False" size="" />
+            <output expression="&quot;Enter the first temperature (in Celsius):&quot;" />
+            <input variable="temp1" />
+            <output expression="&quot;Enter the second temperature (in Celsius):&quot;" />
+            <input variable="temp2" />
+            <if expression="temp1 &gt; temp2">
+                <then>
+                    <output expression="&quot;The first temperature is higher.&quot;" />
+                </then>
+                <else>
+                    <if expression="temp1 &lt; temp2">
+                        <then>
+                            <output expression="&quot;The second temperature is higher.&quot;" />
+                        </then>
+                        <else>
+                            <output expression="&quot;Both temperatures are equal.&quot;" />
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

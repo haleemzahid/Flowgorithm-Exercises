@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="animal" type="String" array="False" size="" />
+            <output expression="&quot;Do you like Cats or Dogs?&quot;" />
+            <input variable="animal" />
+            <if expression="animal == &quot;Cats&quot;">
+                <then>
+                    <output expression="&quot;Cats are so cute and independent!&quot;" />
+                </then>
+                <else>
+                    <output expression="&quot;Dogs are so loyal and friendly!&quot;" />
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

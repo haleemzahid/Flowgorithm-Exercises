@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="hours" type="Integer" array="False" size="" />
+            <output expression="&quot;How many hours did you study today?&quot;" />
+            <input variable="hours" />
+            <if expression="hours &gt;= 5">
+                <then>
+                    <output expression="&quot;Great job! Keep it up.&quot;" />
+                </then>
+                <else>
+                    <output expression="&quot;Try to study a bit more tomorrow.&quot;" />
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

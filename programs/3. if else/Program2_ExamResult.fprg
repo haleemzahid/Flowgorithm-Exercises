@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="marks" type="Integer" array="False" size="" />
+            <output expression="&quot;Enter your marks out of 100:&quot;" />
+            <input variable="marks" />
+            <if expression="marks &gt;= 50">
+                <then>
+                    <output expression="&quot;Congratulations! You passed the exam.&quot;" />
+                </then>
+                <else>
+                    <output expression="&quot;Don't worry! Better luck next time.&quot;" />
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
