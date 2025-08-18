@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <main>
+        <declare name="a, b, sum" type="Integer, Integer, Integer" array="False, False, False" size=""/>
+        <output expression="&quot;Enter first number:&quot;"/>
+        <input variable="a"/>
+        <output expression="&quot;Enter second number:&quot;"/>
+        <input variable="b"/>
+        <assign variable="sum" expression="a + b"/>
+        <output expression="&quot;Sum is: &quot; + sum"/>
+    </main>
+</flowgorithm>

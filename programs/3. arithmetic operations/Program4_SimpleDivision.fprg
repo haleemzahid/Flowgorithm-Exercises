@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <main>
+        <declare name="a, b, quotient" type="Integer, Integer, Real" array="False, False, False" size=""/>
+        <output expression="&quot;Enter numerator:&quot;"/>
+        <input variable="a"/>
+        <output expression="&quot;Enter denominator:&quot;"/>
+        <input variable="b"/>
+        <if expression="b != 0">
+            <then>
+                <assign variable="quotient" expression="a / b"/>
+                <output expression="&quot;Quotient is: &quot; + quotient"/>
+            </then>
+            <else>
+                <output expression="&quot;Cannot divide by zero!&quot;"/>
+            </else>
+        </if>
+    </main>
+</flowgorithm>

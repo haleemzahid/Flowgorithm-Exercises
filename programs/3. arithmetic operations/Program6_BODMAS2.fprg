@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <main>
+        <declare name="a, b, c, result" type="Integer, Integer, Integer, Integer" array="False, False, False, False" size=""/>
+        <output expression="&quot;Enter three numbers (a, b, c):&quot;"/>
+        <input variable="a"/>
+        <input variable="b"/>
+        <input variable="c"/>
+        <assign variable="result" expression="(a + b) * c"/>
+        <output expression="&quot;Result of (a + b) * c is: &quot; + result"/>
+    </main>
+</flowgorithm>
