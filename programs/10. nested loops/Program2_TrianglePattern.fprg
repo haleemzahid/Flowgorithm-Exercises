@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="i, j, rows" type="Integer, Integer, Integer" array="False, False, False" size=""/>
+        <output expression="&quot;Enter number of rows for the triangle:&quot;"/>
+        <input variable="rows"/>
+        <assign variable="i" expression="1"/>
+        <while expression="i <= rows">
+            <assign variable="j" expression="1"/>
+            <while expression="j <= i">
+                <output expression="&quot;#&quot;" newline="False"/>
+                <assign variable="j" expression="j + 1"/>
+            </while>
+            <output expression="&quot;&quot;"/>
+            <assign variable="i" expression="i + 1"/>
+        </while>
+    </body>
+</flowgorithm>

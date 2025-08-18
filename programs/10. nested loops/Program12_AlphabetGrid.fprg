@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="i, j, n, ch" type="Integer, Integer, Integer, String" array="False, False, False, False" size=""/>
+        <output expression="&quot;Enter grid size for alphabet grid:&quot;"/>
+        <input variable="n"/>
+        <assign variable="i" expression="1"/>
+        <while expression="i <= n">
+            <assign variable="j" expression="1"/>
+            <while expression="j <= n">
+                <assign variable="ch" expression="chr(64 + j)"/>
+                <output expression="ch" newline="False"/>
+                <output expression="&quot; &quot;" newline="False"/>
+                <assign variable="j" expression="j + 1"/>
+            </while>
+            <output expression="&quot;&quot;"/>
+            <assign variable="i" expression="i + 1"/>
+        </while>
+    </body>
+</flowgorithm>

@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <output expression="&quot;Spiral number pattern is a bit advanced for Flowgorithm basics, so try a simple grid instead!&quot;"/>
+    </body>
+</flowgorithm>

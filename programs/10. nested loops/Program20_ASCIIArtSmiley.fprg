@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <output expression="&quot;Here is a simple ASCII art smiley!&quot;"/>
+        <output expression="&quot;  *****  &quot;"/>
+        <output expression="&quot; *     * &quot;"/>
+        <output expression="&quot;* 0   0 *"/>
+        <output expression="&quot;*  \_/  *"/>
+        <output expression="&quot; *     * &quot;"/>
+        <output expression="&quot;  *****  &quot;"/>
+    </body>
+</flowgorithm>

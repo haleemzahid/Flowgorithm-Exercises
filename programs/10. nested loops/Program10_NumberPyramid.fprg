@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="i, j, n" type="Integer, Integer, Integer" array="False, False, False" size=""/>
+        <output expression="&quot;Enter the height of the number pyramid:&quot;"/>
+        <input variable="n"/>
+        <assign variable="i" expression="1"/>
+        <while expression="i <= n">
+            <assign variable="j" expression="1"/>
+            <while expression="j <= i">
+                <output expression="i" newline="False"/>
+                <assign variable="j" expression="j + 1"/>
+            </while>
+            <output expression="&quot;&quot;"/>
+            <assign variable="i" expression="i + 1"/>
+        </while>
+    </body>
+</flowgorithm>

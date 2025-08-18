@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="i, j, size" type="Integer, Integer, Integer" array="False, False, False" size=""/>
+        <output expression="&quot;Enter the size of the chessboard:&quot;"/>
+        <input variable="size"/>
+        <assign variable="i" expression="1"/>
+        <while expression="i <= size">
+            <assign variable="j" expression="1"/>
+            <while expression="j <= size">
+                <if expression="(i + j) mod 2 = 0">
+                    <then>
+                        <output expression="&quot;#&quot;" newline="False"/>
+                    </then>
+                    <else>
+                        <output expression="&quot; &quot;" newline="False"/>
+                    </else>
+                </if>
+                <assign variable="j" expression="j + 1"/>
+            </while>
+            <output expression="&quot;&quot;"/>
+            <assign variable="i" expression="i + 1"/>
+        </while>
+    </body>
+</flowgorithm>
