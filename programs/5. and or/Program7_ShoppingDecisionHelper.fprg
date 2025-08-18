@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="hasBudget, isNecessary" type="Boolean, Boolean" array="False, False" size=""/>
+        <output expression="&quot;Welcome to the Shopping Decision Helper!&quot;"/>
+        <output expression="&quot;Do you have the budget? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="hasBudget"/>
+        <output expression="&quot;Is the item necessary? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="isNecessary"/>
+        <if expression="hasBudget == 1 AND isNecessary == 1">
+            <then>
+                <output expression="&quot;You can proceed with the purchase!&quot;"/>
+            </then>
+            <else>
+                <output expression="&quot;It might be better to save your money.&quot;"/>
+            </else>
+        </if>
+    </body>
+</flowgorithm>

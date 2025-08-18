@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="isInMood, hasFreeTime" type="Boolean, Boolean" array="False, False" size=""/>
+        <output expression="&quot;Welcome to the Party Attendance Checker!&quot;"/>
+        <output expression="&quot;Are you in the mood for a party? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="isInMood"/>
+        <output expression="&quot;Do you have free time? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="hasFreeTime"/>
+        <if expression="isInMood == 1 AND hasFreeTime == 1">
+            <then>
+                <output expression="&quot;You should attend the party and have fun!&quot;"/>
+            </then>
+            <else>
+                <output expression="&quot;Maybe skip the party and focus on other priorities.&quot;"/>
+            </else>
+        </if>
+    </body>
+</flowgorithm>

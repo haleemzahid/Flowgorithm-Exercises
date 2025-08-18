@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="isPlayersAvailable, hasTime" type="Boolean, Boolean" array="False, False" size=""/>
+        <output expression="&quot;Welcome to the Game Night Planner!&quot;"/>
+        <output expression="&quot;Are the players available? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="isPlayersAvailable"/>
+        <output expression="&quot;Do you have time for a game night? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="hasTime"/>
+        <if expression="isPlayersAvailable == 1 AND hasTime == 1">
+            <then>
+                <output expression="&quot;Plan your game night and have fun!&quot;"/>
+            </then>
+            <else>
+                <output expression="&quot;Maybe plan for another day when everyone is free."&quot;"/>
+            </else>
+        </if>
+    </body>
+</flowgorithm>

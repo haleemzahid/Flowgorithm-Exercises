@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="isWeatherGood, isMotivated" type="Boolean, Boolean" array="False, False" size=""/>
+        <output expression="&quot;Welcome to the Exercise Motivation Checker!&quot;"/>
+        <output expression="&quot;Is the weather good? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="isWeatherGood"/>
+        <output expression="&quot;Are you feeling motivated? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="isMotivated"/>
+        <if expression="isWeatherGood == 1 AND isMotivated == 1">
+            <then>
+                <output expression="&quot;It's a great time to exercise outdoors!&quot;"/>
+            </then>
+            <else>
+                <output expression="&quot;Maybe try some indoor exercises or rest for now.&quot;"/>
+            </else>
+        </if>
+    </body>
+</flowgorithm>

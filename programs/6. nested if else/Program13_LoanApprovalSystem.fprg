@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <main>
+        <declare name="income, creditScore" type="Integer, Integer" array="False, False" size=""/>
+        <output expression="&quot;Enter your monthly income:&quot;"/>
+        <input variable="income"/>
+        <output expression="&quot;Enter your credit score:&quot;"/>
+        <input variable="creditScore"/>
+        <if expression="income &gt;= 50000">
+            <then>
+                <if expression="creditScore &gt;= 700">
+                    <then>
+                        <output expression="&quot;Loan approved!&quot;"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;Improve your credit score for approval.&quot;"/>
+                    </else>
+                </if>
+            </then>
+            <else>
+                <output expression="&quot;Income too low for loan approval.&quot;"/>
+            </else>
+        </if>
+    </main>
+</flowgorithm>

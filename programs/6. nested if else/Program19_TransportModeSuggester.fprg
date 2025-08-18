@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <main>
+        <declare name="distance, time" type="Integer, Integer" array="False, False" size=""/>
+        <output expression="&quot;Enter distance to destination (km):&quot;"/>
+        <input variable="distance"/>
+        <output expression="&quot;Enter available time (minutes):&quot;"/>
+        <input variable="time"/>
+        <if expression="distance &lt;= 2">
+            <then>
+                <output expression="&quot;Walk or use a bicycle.&quot;"/>
+            </then>
+            <else>
+                <if expression="time &lt;= 15">
+                    <then>
+                        <output expression="&quot;Take a taxi or drive.&quot;"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;Use public transport.&quot;"/>
+                    </else>
+                </if>
+            </else>
+        </if>
+    </main>
+</flowgorithm>

@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="isInterested, isAvailable" type="Boolean, Boolean" array="False, False" size=""/>
+        <output expression="&quot;Welcome to the Event Participation Checker!&quot;"/>
+        <output expression="&quot;Are you interested in the event? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="isInterested"/>
+        <output expression="&quot;Are you available at the event time? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="isAvailable"/>
+        <if expression="isInterested == 1 AND isAvailable == 1">
+            <then>
+                <output expression="&quot;You should participate in the event!&quot;"/>
+            </then>
+            <else>
+                <output expression="&quot;Maybe skip this event and focus on other priorities.&quot;"/>
+            </else>
+        </if>
+    </body>
+</flowgorithm>

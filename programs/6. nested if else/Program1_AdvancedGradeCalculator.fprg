@@ -1,0 +1,96 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <main>
+        <declare name="grade" type="Integer" array="False" size=""/>
+        <declare name="result" type="String" array="False" size=""/>
+        <output expression="&quot;Welcome to the Advanced Grade Calculator!&quot;"/>
+        <output expression="&quot;Please enter your numeric grade (0-100):&quot;"/>
+        <input variable="grade"/>
+        <if expression="grade &gt;= 90">
+            <then>
+                <if expression="grade &gt;= 97">
+                    <then>
+                        <assign variable="result" expression="&quot;A+&quot;"/>
+                    </then>
+                    <else>
+                        <if expression="grade &gt;= 93">
+                            <then>
+                                <assign variable="result" expression="&quot;A&quot;"/>
+                            </then>
+                            <else>
+                                <assign variable="result" expression="&quot;A-&quot;"/>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+            </then>
+            <else>
+                <if expression="grade &gt;= 80">
+                    <then>
+                        <if expression="grade &gt;= 87">
+                            <then>
+                                <assign variable="result" expression="&quot;B+&quot;"/>
+                            </then>
+                            <else>
+                                <if expression="grade &gt;= 83">
+                                    <then>
+                                        <assign variable="result" expression="&quot;B&quot;"/>
+                                    </then>
+                                    <else>
+                                        <assign variable="result" expression="&quot;B-&quot;"/>
+                                    </else>
+                                </if>
+                            </else>
+                        </if>
+                    </then>
+                    <else>
+                        <if expression="grade &gt;= 70">
+                            <then>
+                                <if expression="grade &gt;= 77">
+                                    <then>
+                                        <assign variable="result" expression="&quot;C+&quot;"/>
+                                    </then>
+                                    <else>
+                                        <if expression="grade &gt;= 73">
+                                            <then>
+                                                <assign variable="result" expression="&quot;C&quot;"/>
+                                            </then>
+                                            <else>
+                                                <assign variable="result" expression="&quot;C-&quot;"/>
+                                            </else>
+                                        </if>
+                                    </else>
+                                </if>
+                            </then>
+                            <else>
+                                <if expression="grade &gt;= 60">
+                                    <then>
+                                        <if expression="grade &gt;= 67">
+                                            <then>
+                                                <assign variable="result" expression="&quot;D+&quot;"/>
+                                            </then>
+                                            <else>
+                                                <if expression="grade &gt;= 63">
+                                                    <then>
+                                                        <assign variable="result" expression="&quot;D&quot;"/>
+                                                    </then>
+                                                    <else>
+                                                        <assign variable="result" expression="&quot;D-&quot;"/>
+                                                    </else>
+                                                </if>
+                                            </else>
+                                        </if>
+                                    </then>
+                                    <else>
+                                        <assign variable="result" expression="&quot;F&quot;"/>
+                                    </else>
+                                </if>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+            </else>
+        </if>
+        <output expression="&quot;Your grade is: &quot; + result"/>
+    </main>
+</flowgorithm>

@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <main>
+        <declare name="season, weather" type="String, String" array="False, False" size=""/>
+        <output expression="&quot;Enter the season (summer/winter):&quot;"/>
+        <input variable="season"/>
+        <output expression="&quot;Is it sunny or rainy?&quot;"/>
+        <input variable="weather"/>
+        <if expression="season = &quot;summer&quot;">
+            <then>
+                <if expression="weather = &quot;sunny&quot;">
+                    <then>
+                        <output expression="&quot;Go swimming!&quot;"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;Visit a museum!&quot;"/>
+                    </else>
+                </if>
+            </then>
+            <else>
+                <if expression="weather = &quot;sunny&quot;">
+                    <then>
+                        <output expression="&quot;Go skiing!&quot;"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;Read a book at home!&quot;"/>
+                    </else>
+                </if>
+            </else>
+        </if>
+    </main>
+</flowgorithm>

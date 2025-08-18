@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <main>
+        <declare name="income" type="Integer" array="False" size=""/>
+        <output expression="&quot;Enter your annual income:&quot;"/>
+        <input variable="income"/>
+        <if expression="income &gt;= 1000000">
+            <then>
+                <output expression="&quot;You are in the highest tax bracket.&quot;"/>
+            </then>
+            <else>
+                <if expression="income &gt;= 500000">
+                    <then>
+                        <output expression="&quot;You are in the middle tax bracket.&quot;"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;You are in the lowest tax bracket.&quot;"/>
+                    </else>
+                </if>
+            </else>
+        </if>
+    </main>
+</flowgorithm>

@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <main>
+        <declare name="speed" type="Integer" array="False" size=""/>
+        <output expression="&quot;Enter your internet speed (Mbps):&quot;"/>
+        <input variable="speed"/>
+        <if expression="speed &gt;= 100">
+            <then>
+                <output expression="&quot;Ultra-fast internet!&quot;"/>
+            </then>
+            <else>
+                <if expression="speed &gt;= 50">
+                    <then>
+                        <output expression="&quot;Fast internet.&quot;"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;Consider upgrading your internet plan.&quot;"/>
+                    </else>
+                </if>
+            </else>
+        </if>
+    </main>
+</flowgorithm>

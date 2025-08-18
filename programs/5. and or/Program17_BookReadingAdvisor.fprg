@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="isInMood, hasBook" type="Boolean, Boolean" array="False, False" size=""/>
+        <output expression="&quot;Welcome to the Book Reading Advisor!&quot;"/>
+        <output expression="&quot;Are you in the mood to read? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="isInMood"/>
+        <output expression="&quot;Do you have a book to read? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="hasBook"/>
+        <if expression="isInMood == 1 AND hasBook == 1">
+            <then>
+                <output expression="&quot;Enjoy your reading time!&quot;"/>
+            </then>
+            <else>
+                <output expression="&quot;Maybe find a book or wait until you're in the mood.&quot;"/>
+            </else>
+        </if>
+    </body>
+</flowgorithm>

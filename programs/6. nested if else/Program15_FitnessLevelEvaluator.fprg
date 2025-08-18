@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <main>
+        <declare name="pushups, runTime" type="Integer, Integer" array="False, False" size=""/>
+        <output expression="&quot;How many pushups can you do?&quot;"/>
+        <input variable="pushups"/>
+        <output expression="&quot;How many minutes can you run without stopping?&quot;"/>
+        <input variable="runTime"/>
+        <if expression="pushups &gt;= 30">
+            <then>
+                <if expression="runTime &gt;= 20">
+                    <then>
+                        <output expression="&quot;Excellent fitness level!&quot;"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;Good upper body strength!&quot;"/>
+                    </else>
+                </if>
+            </then>
+            <else>
+                <if expression="runTime &gt;= 20">
+                    <then>
+                        <output expression="&quot;Good endurance!&quot;"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;Keep training to improve fitness.&quot;"/>
+                    </else>
+                </if>
+            </else>
+        </if>
+    </main>
+</flowgorithm>

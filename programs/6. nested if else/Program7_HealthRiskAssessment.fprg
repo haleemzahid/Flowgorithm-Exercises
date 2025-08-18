@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <main>
+        <declare name="age, smoker" type="Integer, Integer" array="False, False" size=""/>
+        <output expression="&quot;Enter your age:&quot;"/>
+        <input variable="age"/>
+        <output expression="&quot;Do you smoke? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="smoker"/>
+        <if expression="age &gt;= 45">
+            <then>
+                <if expression="smoker = 1">
+                    <then>
+                        <output expression="&quot;High health risk.&quot;"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;Moderate health risk.&quot;"/>
+                    </else>
+                </if>
+            </then>
+            <else>
+                <output expression="&quot;Low health risk.&quot;"/>
+            </else>
+        </if>
+    </main>
+</flowgorithm>

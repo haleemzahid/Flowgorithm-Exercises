@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <main>
+        <declare name="height, speed" type="Integer, Integer" array="False, False" size=""/>
+        <output expression="&quot;Enter your height in cm:&quot;"/>
+        <input variable="height"/>
+        <output expression="&quot;Enter your running speed (km/h):&quot;"/>
+        <input variable="speed"/>
+        <if expression="height &gt;= 180">
+            <then>
+                <if expression="speed &gt;= 15">
+                    <then>
+                        <output expression="&quot;You are suitable for basketball!&quot;"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;You are suitable for volleyball!&quot;"/>
+                    </else>
+                </if>
+            </then>
+            <else>
+                <if expression="speed &gt;= 15">
+                    <then>
+                        <output expression="&quot;You are suitable for athletics!&quot;"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;Try table tennis or chess!&quot;"/>
+                    </else>
+                </if>
+            </else>
+        </if>
+    </main>
+</flowgorithm>

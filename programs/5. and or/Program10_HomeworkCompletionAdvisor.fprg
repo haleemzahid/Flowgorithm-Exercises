@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="isDeadlineNear, hasFreeTime" type="Boolean, Boolean" array="False, False" size=""/>
+        <output expression="&quot;Welcome to the Homework Completion Advisor!&quot;"/>
+        <output expression="&quot;Is the deadline near? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="isDeadlineNear"/>
+        <output expression="&quot;Do you have free time? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="hasFreeTime"/>
+        <if expression="isDeadlineNear == 1 OR hasFreeTime == 1">
+            <then>
+                <output expression="&quot;You should complete your homework now!&quot;"/>
+            </then>
+            <else>
+                <output expression="&quot;You can plan to do it later, but don't forget!&quot;"/>
+            </else>
+        </if>
+    </body>
+</flowgorithm>

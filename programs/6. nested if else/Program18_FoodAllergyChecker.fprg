@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <main>
+        <declare name="peanut, gluten" type="Integer, Integer" array="False, False" size=""/>
+        <output expression="&quot;Are you allergic to peanuts? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="peanut"/>
+        <output expression="&quot;Are you allergic to gluten? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="gluten"/>
+        <if expression="peanut = 1">
+            <then>
+                <output expression="&quot;Avoid foods with peanuts.&quot;"/>
+            </then>
+            <else>
+                <if expression="gluten = 1">
+                    <then>
+                        <output expression="&quot;Avoid foods with gluten.&quot;"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;No major food allergies detected.&quot;"/>
+                    </else>
+                </if>
+            </else>
+        </if>
+    </main>
+</flowgorithm>

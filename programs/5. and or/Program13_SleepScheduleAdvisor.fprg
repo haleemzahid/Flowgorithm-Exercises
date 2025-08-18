@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="isTired, isLate" type="Boolean, Boolean" array="False, False" size=""/>
+        <output expression="&quot;Welcome to the Sleep Schedule Advisor!&quot;"/>
+        <output expression="&quot;Are you feeling tired? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="isTired"/>
+        <output expression="&quot;Is it late at night? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="isLate"/>
+        <if expression="isTired == 1 OR isLate == 1">
+            <then>
+                <output expression="&quot;You should go to sleep now!&quot;"/>
+            </then>
+            <else>
+                <output expression="&quot;You can stay awake a bit longer if needed.&quot;"/>
+            </else>
+        </if>
+    </body>
+</flowgorithm>

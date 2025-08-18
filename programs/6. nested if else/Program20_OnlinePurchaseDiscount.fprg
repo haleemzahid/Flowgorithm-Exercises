@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <main>
+        <declare name="amount, member" type="Integer, Integer" array="False, False" size=""/>
+        <output expression="&quot;Enter purchase amount:&quot;"/>
+        <input variable="amount"/>
+        <output expression="&quot;Are you a member? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="member"/>
+        <if expression="amount &gt;= 1000">
+            <then>
+                <if expression="member = 1">
+                    <then>
+                        <output expression="&quot;You get a 20% discount!&quot;"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;You get a 10% discount!&quot;"/>
+                    </else>
+                </if>
+            </then>
+            <else>
+                <output expression="&quot;No discount available.&quot;"/>
+            </else>
+        </if>
+    </main>
+</flowgorithm>

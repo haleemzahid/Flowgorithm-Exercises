@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <main>
+        <declare name="age, accidents" type="Integer, Integer" array="False, False" size=""/>
+        <output expression="&quot;Enter your age:&quot;"/>
+        <input variable="age"/>
+        <output expression="&quot;Number of accidents in last 5 years:&quot;"/>
+        <input variable="accidents"/>
+        <if expression="age &lt; 25">
+            <then>
+                <output expression="&quot;High insurance premium.&quot;"/>
+            </then>
+            <else>
+                <if expression="accidents &gt;= 2">
+                    <then>
+                        <output expression="&quot;High insurance premium.&quot;"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;Standard insurance premium.&quot;"/>
+                    </else>
+                </if>
+            </else>
+        </if>
+    </main>
+</flowgorithm>

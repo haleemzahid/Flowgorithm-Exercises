@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <main>
+        <declare name="gpa, income" type="Real, Integer" array="False, False" size=""/>
+        <output expression="&quot;Enter your GPA:&quot;"/>
+        <input variable="gpa"/>
+        <if expression="gpa &gt;= 3.5">
+            <then>
+                <output expression="&quot;Enter your family income:&quot;"/>
+                <input variable="income"/>
+                <if expression="income &lt;= 50000">
+                    <then>
+                        <output expression="&quot;You qualify for a scholarship!&quot;"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;You do not qualify due to income.&quot;"/>
+                    </else>
+                </if>
+            </then>
+            <else>
+                <output expression="&quot;You do not qualify due to GPA.&quot;"/>
+            </else>
+        </if>
+    </main>
+</flowgorithm>

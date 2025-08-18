@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="isPacked, hasTicket" type="Boolean, Boolean" array="False, False" size=""/>
+        <output expression="&quot;Welcome to the Travel Readiness Checker!&quot;"/>
+        <output expression="&quot;Have you packed your bags? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="isPacked"/>
+        <output expression="&quot;Do you have your ticket? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="hasTicket"/>
+        <if expression="isPacked == 1 AND hasTicket == 1">
+            <then>
+                <output expression="&quot;You are ready to travel!&quot;"/>
+            </then>
+            <else>
+                <output expression="&quot;Please ensure you are fully prepared before traveling.&quot;"/>
+            </else>
+        </if>
+    </body>
+</flowgorithm>

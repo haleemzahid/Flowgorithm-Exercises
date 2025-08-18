@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="isTime, isPetHungry" type="Boolean, Boolean" array="False, False" size=""/>
+        <output expression="&quot;Welcome to the Pet Care Reminder!&quot;"/>
+        <output expression="&quot;Is it time to care for your pet? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="isTime"/>
+        <output expression="&quot;Is your pet hungry? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="isPetHungry"/>
+        <if expression="isTime == 1 OR isPetHungry == 1">
+            <then>
+                <output expression="&quot;Take care of your pet now!&quot;"/>
+            </then>
+            <else>
+                <output expression="&quot;Your pet seems fine for now.&quot;"/>
+            </else>
+        </if>
+    </body>
+</flowgorithm>

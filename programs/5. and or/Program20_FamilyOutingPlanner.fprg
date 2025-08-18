@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="isWeatherGood, isEveryoneFree" type="Boolean, Boolean" array="False, False" size=""/>
+        <output expression="&quot;Welcome to the Family Outing Planner!&quot;"/>
+        <output expression="&quot;Is the weather good? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="isWeatherGood"/>
+        <output expression="&quot;Is everyone free for the outing? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="isEveryoneFree"/>
+        <if expression="isWeatherGood == 1 AND isEveryoneFree == 1">
+            <then>
+                <output expression="&quot;Plan your family outing and have a great time!&quot;"/>
+            </then>
+            <else>
+                <output expression="&quot;Maybe plan for another day when the weather is better and everyone is free.&quot;"/>
+            </else>
+        </if>
+    </body>
+</flowgorithm>

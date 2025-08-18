@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="hasBudget, isUseful" type="Boolean, Boolean" array="False, False" size=""/>
+        <output expression="&quot;Welcome to the Gadget Purchase Advisor!&quot;"/>
+        <output expression="&quot;Do you have the budget? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="hasBudget"/>
+        <output expression="&quot;Is the gadget useful? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="isUseful"/>
+        <if expression="hasBudget == 1 AND isUseful == 1">
+            <then>
+                <output expression="&quot;You can buy the gadget!&quot;"/>
+            </then>
+            <else>
+                <output expression="&quot;Consider saving your money for something more important.&quot;"/>
+            </else>
+        </if>
+    </body>
+</flowgorithm>

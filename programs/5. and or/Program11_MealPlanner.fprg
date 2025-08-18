@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="hasIngredients, isHungry" type="Boolean, Boolean" array="False, False" size=""/>
+        <output expression="&quot;Welcome to the Meal Planner!&quot;"/>
+        <output expression="&quot;Do you have the necessary ingredients? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="hasIngredients"/>
+        <output expression="&quot;Are you hungry? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="isHungry"/>
+        <if expression="hasIngredients == 1 AND isHungry == 1">
+            <then>
+                <output expression="&quot;You can prepare a meal now!&quot;"/>
+            </then>
+            <else>
+                <output expression="&quot;Maybe order food or wait until you have ingredients.&quot;"/>
+            </else>
+        </if>
+    </body>
+</flowgorithm>

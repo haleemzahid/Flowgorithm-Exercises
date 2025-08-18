@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <main>
+        <declare name="score, attempts" type="Integer, Integer" array="False, False" size=""/>
+        <output expression="&quot;Enter your exam score (0-100):&quot;"/>
+        <input variable="score"/>
+        <if expression="score &lt; 50">
+            <then>
+                <output expression="&quot;How many attempts have you made?&quot;"/>
+                <input variable="attempts"/>
+                <if expression="attempts &lt; 3">
+                    <then>
+                        <output expression="&quot;You can retake the exam.&quot;"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;No more retakes allowed.&quot;"/>
+                    </else>
+                </if>
+            </then>
+            <else>
+                <output expression="&quot;You passed the exam!&quot;"/>
+            </else>
+        </if>
+    </main>
+</flowgorithm>

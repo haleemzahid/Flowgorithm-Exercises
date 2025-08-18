@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <main>
+        <declare name="score, interview" type="Integer, Integer" array="False, False" size=""/>
+        <output expression="&quot;Enter your test score (0-100):&quot;"/>
+        <input variable="score"/>
+        <if expression="score &gt;= 85">
+            <then>
+                <output expression="&quot;Did you pass the interview? (1 for Yes, 0 for No):&quot;"/>
+                <input variable="interview"/>
+                <if expression="interview = 1">
+                    <then>
+                        <output expression="&quot;Congratulations! You are admitted.&quot;"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;You must pass the interview for admission.&quot;"/>
+                    </else>
+                </if>
+            </then>
+            <else>
+                <output expression="&quot;Your test score is too low for admission.&quot;"/>
+            </else>
+        </if>
+    </main>
+</flowgorithm>

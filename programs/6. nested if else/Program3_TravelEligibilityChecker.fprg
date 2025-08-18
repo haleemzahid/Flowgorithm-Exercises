@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <main>
+        <declare name="passport, visa" type="Integer, Integer" array="False, False" size=""/>
+        <output expression="&quot;Do you have a valid passport? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="passport"/>
+        <if expression="passport = 1">
+            <then>
+                <output expression="&quot;Do you have a visa? (1 for Yes, 0 for No):&quot;"/>
+                <input variable="visa"/>
+                <if expression="visa = 1">
+                    <then>
+                        <output expression="&quot;You are eligible to travel internationally!&quot;"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;You need a visa to travel.&quot;"/>
+                    </else>
+                </if>
+            </then>
+            <else>
+                <output expression="&quot;You need a valid passport to travel.&quot;"/>
+            </else>
+        </if>
+    </main>
+</flowgorithm>

@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <main>
+        <declare name="genre, age" type="String, Integer" array="False, False" size=""/>
+        <output expression="&quot;Enter your favorite genre (action/comedy/drama):&quot;"/>
+        <input variable="genre"/>
+        <output expression="&quot;Enter your age:&quot;"/>
+        <input variable="age"/>
+        <if expression="genre = &quot;action&quot;">
+            <then>
+                <if expression="age &gt;= 18">
+                    <then>
+                        <output expression="&quot;Watch an action thriller!&quot;"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;Watch an animated action movie!&quot;"/>
+                    </else>
+                </if>
+            </then>
+            <else>
+                <if expression="genre = &quot;comedy&quot;">
+                    <then>
+                        <output expression="&quot;Watch a family comedy!&quot;"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;Watch a classic drama!&quot;"/>
+                    </else>
+                </if>
+            </else>
+        </if>
+    </main>
+</flowgorithm>

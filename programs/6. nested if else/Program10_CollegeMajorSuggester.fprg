@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <main>
+        <declare name="math, science, art" type="Integer, Integer, Integer" array="False, False, False" size=""/>
+        <output expression="&quot;Rate your interest in Math (1-10):&quot;"/>
+        <input variable="math"/>
+        <output expression="&quot;Rate your interest in Science (1-10):&quot;"/>
+        <input variable="science"/>
+        <output expression="&quot;Rate your interest in Art (1-10):&quot;"/>
+        <input variable="art"/>
+        <if expression="math &gt;= 8">
+            <then>
+                <output expression="&quot;Consider Engineering or Mathematics.&quot;"/>
+            </then>
+            <else>
+                <if expression="science &gt;= 8">
+                    <then>
+                        <output expression="&quot;Consider Medicine or Science.&quot;"/>
+                    </then>
+                    <else>
+                        <if expression="art &gt;= 8">
+                            <then>
+                                <output expression="&quot;Consider Arts or Design.&quot;"/>
+                            </then>
+                            <else>
+                                <output expression="&quot;Explore different fields to find your passion.&quot;"/>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+            </else>
+        </if>
+    </main>
+</flowgorithm>
