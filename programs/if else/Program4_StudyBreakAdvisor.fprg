@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="studyHours, isTired" type="Integer, Boolean" array="False, False" size=""/>
+        <output expression="&quot;Welcome to the Study Break Advisor!&quot;"/>
+        <output expression="&quot;How many hours have you been studying?&quot;"/>
+        <input variable="studyHours"/>
+        <output expression="&quot;Are you feeling tired? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="isTired"/>
+        <if expression="studyHours &gt;= 2 AND isTired == 1">
+            <then>
+                <output expression="&quot;You should take a break and relax for a while!&quot;"/>
+            </then>
+            <else>
+                <output expression="&quot;Keep going, you are doing great!&quot;"/>
+            </else>
+        </if>
+    </body>
+</flowgorithm>

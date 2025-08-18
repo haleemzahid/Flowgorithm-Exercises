@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="hasTime, isEnergetic" type="Boolean, Boolean" array="False, False" size=""/>
+        <output expression="&quot;Welcome to the Fitness Routine Selector!&quot;"/>
+        <output expression="&quot;Do you have time for exercise? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="hasTime"/>
+        <output expression="&quot;Are you feeling energetic? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="isEnergetic"/>
+        <if expression="hasTime == 1 AND isEnergetic == 1">
+            <then>
+                <output expression="&quot;You can do a full workout session!&quot;"/>
+            </then>
+            <else>
+                <if expression="hasTime == 1 AND isEnergetic == 0">
+                    <then>
+                        <output expression="&quot;Try some light stretching or yoga.&quot;"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;Maybe rest and plan for exercise later.&quot;"/>
+                    </else>
+                </if>
+            </else>
+        </if>
+    </body>
+</flowgorithm>

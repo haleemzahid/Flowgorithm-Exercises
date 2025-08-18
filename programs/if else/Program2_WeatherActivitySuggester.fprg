@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="weather" type="String" array="False" size=""/>
+        <output expression="&quot;Welcome to the Weather Activity Suggester!&quot;"/>
+        <output expression="&quot;What is the weather like? (sunny, rainy, snowy):&quot;"/>
+        <input variable="weather"/>
+        <if expression="weather == &quot;sunny&quot;">
+            <then>
+                <output expression="&quot;It is a great day for a picnic or outdoor sports!&quot;"/>
+            </then>
+            <else>
+                <if expression="weather == &quot;rainy&quot;">
+                    <then>
+                        <output expression="&quot;How about reading a book or watching a movie indoors?&quot;"/>
+                    </then>
+                    <else>
+                        <if expression="weather == &quot;snowy&quot;">
+                            <then>
+                                <output expression="&quot;You can build a snowman or go skiing!&quot;"/>
+                            </then>
+                            <else>
+                                <output expression="&quot;Sorry, I don't have suggestions for this weather.&quot;"/>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+            </else>
+        </if>
+    </body>
+</flowgorithm>

@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="isRainy, friendsAvailable" type="Boolean, Boolean" array="False, False" size=""/>
+        <output expression="&quot;Welcome to the Movie Night Planner!&quot;"/>
+        <output expression="&quot;Is it rainy outside? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="isRainy"/>
+        <output expression="&quot;Are your friends available? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="friendsAvailable"/>
+        <if expression="isRainy == 1 OR friendsAvailable == 1">
+            <then>
+                <output expression="&quot;It's a great time for a movie night!&quot;"/>
+            </then>
+            <else>
+                <output expression="&quot;Maybe plan for another day when the weather is better or friends are free.&quot;"/>
+            </else>
+        </if>
+    </body>
+</flowgorithm>

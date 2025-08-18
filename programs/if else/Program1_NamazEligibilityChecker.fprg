@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="age, isClean" type="Integer, Boolean" array="False, False" size=""/>
+        <output expression="&quot;Welcome to the Namaz Eligibility Checker!&quot;"/>
+        <output expression="&quot;Please enter your age:&quot;"/>
+        <input variable="age"/>
+        <output expression="&quot;Are you clean? (1 for Yes, 0 for No):&quot;"/>
+        <input variable="isClean"/>
+        <if expression="age &gt;= 7 AND isClean == 1">
+            <then>
+                <output expression="&quot;You are eligible to perform Namaz!&quot;"/>
+            </then>
+            <else>
+                <output expression="&quot;You are not eligible to perform Namaz. Please ensure you meet the requirements.&quot;"/>
+            </else>
+        </if>
+    </body>
+</flowgorithm>
