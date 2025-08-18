@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <main>
+        <declare name="i, fact" type="Integer, Integer" array="False, False" size=""/>
+        <assign variable="fact" expression="1"/>
+        <output expression="&quot;Let's calculate 5 factorial!&quot;"/>
+        <for variable="i" start="1" end="5" step="1">
+            <assign variable="fact" expression="fact * i"/>
+        </for>
+        <output expression="&quot;5! = &quot; + fact + &quot; 🎈&quot;"/>
+    </main>
+</flowgorithm>

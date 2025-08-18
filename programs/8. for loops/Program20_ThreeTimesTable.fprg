@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <main>
+        <declare name="i, num, product" type="Integer, Integer, Integer" array="False, False, False" size=""/>
+        <output expression="&quot;Let's print the 3 times table!&quot;"/>
+        <assign variable="num" expression="3"/>
+        <for variable="i" start="1" end="10" step="1">
+            <assign variable="product" expression="num * i"/>
+            <output expression="num + &quot; x &quot; + i + &quot; = &quot; + product"/>
+        </for>
+        <output expression="&quot;3 times table is fun! 🎉&quot;"/>
+    </main>
+</flowgorithm>

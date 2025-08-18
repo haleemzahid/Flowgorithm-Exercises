@@ -7,6 +7,8 @@ This document provides step-by-step instructions for AI agents to create 20 Flow
    - The user will provide topics or themes for the programs.
    - Each program should demonstrate logical operations, such as combining conditions with AND & OR.
 
+  - Programs should be fun, engaging, and student-friendly. Use creative prompts and playful outputs, especially for activities involving loops, arithmetic, or tables.
+
 2. **Plan the Programs**:
    - Create a list of 20 program names based on the provided topics.
    - Ensure the names are descriptive and numbered (e.g., `Program1_Name`, `Program2_Name`).
@@ -32,6 +34,8 @@ This document provides step-by-step instructions for AI agents to create 20 Flow
 - Carefully read the user's instructions.
 - Clarify any ambiguities before proceeding.
 
+ - Make programs enjoyable for students. Use friendly language, emojis, and playful messages where appropriate.
+
 ### Step 2: Plan the Programs
 - Create a list of 20 program names based on the user's topics.
 - Example:
@@ -46,6 +50,8 @@ This document provides step-by-step instructions for AI agents to create 20 Flow
   2. Include input prompts for user interaction.
   3. Use logical conditions (AND & OR) to make decisions.
   4. Provide clear and engaging output messages.
+
+ - For loop and arithmetic activities, make the experience interactive and fun. For example, use countdowns with "Liftoff! 🚀", multiplication tables with "Math magic complete! ✨", and counting games with positive reinforcement.
 
 - Example Program:
   ```xml
@@ -84,5 +90,7 @@ This document provides step-by-step instructions for AI agents to create 20 Flow
 - Maintain a consistent structure and style across all programs.
 - Use engaging and age-appropriate language for prompts and outputs.
 - If the user provides additional instructions, incorporate them into the programs.
+
+ - Always prioritize making the programs enjoyable and accessible for students. Creativity and fun are encouraged in both prompts and outputs.
 
 By following these instructions, AI agents can efficiently create high-quality Flowgorithm programs that meet the user's needs.

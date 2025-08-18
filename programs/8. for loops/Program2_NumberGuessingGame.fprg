@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="secretNumber, guess, attempts" type="Integer, Integer, Integer" array="False, False, False" size=""/>
+        <assign variable="secretNumber" expression="7"/>
+        <assign variable="attempts" expression="0"/>
+        <output expression="&quot;Welcome to the Number Guessing Game! 🎲&quot;"/>
+        <output expression="&quot;Guess the secret number between 1 and 10!&quot;"/>
+        <output expression="&quot;Enter your guess:&quot;"/>
+        <input variable="guess"/>
+        <assign variable="attempts" expression="attempts + 1"/>
+        <while expression="guess != secretNumber">
+            <output expression="&quot;Oops! Try again. Enter your guess:&quot;"/>
+            <input variable="guess"/>
+            <assign variable="attempts" expression="attempts + 1"/>
+        </while>
+        <output expression="&quot;Congratulations! You guessed it in &quot; + attempts + &quot; tries! 🎉&quot;"/>
+    </body>
+</flowgorithm>

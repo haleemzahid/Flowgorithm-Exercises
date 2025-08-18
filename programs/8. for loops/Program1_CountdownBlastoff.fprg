@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <main>
+        <declare name="start, i" type="Integer, Integer" array="False, False" size=""/>
+        <output expression="&quot;Let's blast off! Enter a number to start the countdown:&quot;"/>
+        <input variable="start"/>
+        <output expression="&quot;Countdown begins!&quot;"/>
+        <for variable="i" start="start" end="1" step="-1">
+            <output expression="i"/>
+        </for>
+        <output expression="&quot;Liftoff! 🚀&quot;"/>
+    </main>
+</flowgorithm>

@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <main>
+        <declare name="num, i, product" type="Integer, Integer, Integer" array="False, False, False" size=""/>
+        <output expression="&quot;Let's play with tables! Enter a number for its multiplication table:&quot;"/>
+        <input variable="num"/>
+        <output expression="&quot;Here comes the table for &quot; + num + &quot;!&quot;"/>
+        <for variable="i" start="1" end="10" step="1">
+            <assign variable="product" expression="num * i"/>
+            <output expression="num + &quot; x &quot; + i + &quot; = &quot; + product"/>
+        </for>
+        <output expression="&quot;Math magic complete! ✨&quot;"/>
+    </main>
+</flowgorithm>

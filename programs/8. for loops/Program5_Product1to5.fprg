@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <main>
+        <declare name="i, product" type="Integer, Integer" array="False, False" size=""/>
+        <assign variable="product" expression="1"/>
+        <output expression="&quot;Let's multiply numbers from 1 to 5!&quot;"/>
+        <for variable="i" start="1" end="5" step="1">
+            <assign variable="product" expression="product * i"/>
+        </for>
+        <output expression="&quot;The product is: &quot; + product + &quot; 🏆&quot;"/>
+    </main>
+</flowgorithm>

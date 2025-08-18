@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <main>
+        <declare name="i" type="Integer" array="False" size=""/>
+        <output expression="&quot;Let's print the alphabet from A to Z!&quot;"/>
+        <for variable="i" start="65" end="90" step="1">
+            <output expression="chr(i)"/>
+        </for>
+        <output expression="&quot;Alphabet complete! 🔤&quot;"/>
+    </main>
+</flowgorithm>

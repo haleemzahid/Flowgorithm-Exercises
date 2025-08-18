@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <main>
+        <declare name="i, sum" type="Integer, Integer" array="False, False" size=""/>
+        <assign variable="sum" expression="0"/>
+        <output expression="&quot;Let's add odd numbers from 1 to 19!&quot;"/>
+        <for variable="i" start="1" end="19" step="2">
+            <assign variable="sum" expression="sum + i"/>
+        </for>
+        <output expression="&quot;The sum is: &quot; + sum + &quot; 🧮&quot;"/>
+    </main>
+</flowgorithm>
