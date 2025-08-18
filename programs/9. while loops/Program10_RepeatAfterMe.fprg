@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="phrase" type="String" array="False" size=""/>
+        <output expression="&quot;Type 'stop' to end. Otherwise, type anything and I'll repeat it!&quot;"/>
+        <input variable="phrase"/>
+        <while expression="phrase != 'stop'">
+            <output expression="&quot;You said: &quot; + phrase"/>
+            <input variable="phrase"/>
+        </while>
+        <output expression="&quot;Game over!&quot;"/>
+    </body>
+</flowgorithm>

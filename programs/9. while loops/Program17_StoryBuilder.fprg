@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="sentence" type="String" array="False" size=""/>
+        <output expression="&quot;Let's build a story! Type a sentence (or 'end' to finish):&quot;"/>
+        <input variable="sentence"/>
+        <while expression="sentence != 'end'">
+            <output expression="&quot;Story so far: &quot; + sentence"/>
+            <input variable="sentence"/>
+        </while>
+        <output expression="&quot;The story is complete! 📖&quot;"/>
+    </body>
+</flowgorithm>

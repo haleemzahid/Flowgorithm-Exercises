@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="askAgain" type="String" array="False" size=""/>
+        <output expression="&quot;Welcome to the Magic 8 Ball! 🎱&quot;"/>
+        <output expression="&quot;Ask a yes/no question and type 'go' to get an answer!&quot;"/>
+        <input variable="askAgain"/>
+        <while expression="askAgain = 'go'">
+            <output expression="&quot;The Magic 8 Ball says: Maybe!&quot;"/>
+            <output expression="&quot;Type 'go' to ask again, or anything else to stop:&quot;"/>
+            <input variable="askAgain"/>
+        </while>
+        <output expression="&quot;Thanks for playing!&quot;"/>
+    </body>
+</flowgorithm>

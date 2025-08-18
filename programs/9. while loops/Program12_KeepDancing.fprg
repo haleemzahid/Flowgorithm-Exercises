@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="move" type="String" array="False" size=""/>
+        <output expression="&quot;Type 'dance' to keep dancing, or anything else to stop!&quot;"/>
+        <input variable="move"/>
+        <while expression="move = 'dance'">
+            <output expression="&quot;💃 Keep dancing!&quot;"/>
+            <input variable="move"/>
+        </while>
+        <output expression="&quot;Dance party over!&quot;"/>
+    </body>
+</flowgorithm>

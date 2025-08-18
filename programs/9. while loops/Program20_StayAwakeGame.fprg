@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="awake" type="String" array="False" size=""/>
+        <output expression="&quot;Type 'awake' to stay awake, or anything else to fall asleep!&quot;"/>
+        <input variable="awake"/>
+        <while expression="awake = 'awake'">
+            <output expression="&quot;Still awake! 😃&quot;"/>
+            <input variable="awake"/>
+        </while>
+        <output expression="&quot;You fell asleep! 😴&quot;"/>
+    </body>
+</flowgorithm>

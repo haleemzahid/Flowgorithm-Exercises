@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="draw" type="String" array="False" size=""/>
+        <output expression="&quot;Type 'draw' to keep drawing, or anything else to stop!&quot;"/>
+        <input variable="draw"/>
+        <while expression="draw = 'draw'">
+            <output expression="&quot;🎨 Drawing...&quot;"/>
+            <input variable="draw"/>
+        </while>
+        <output expression="&quot;Art session over!&quot;"/>
+    </body>
+</flowgorithm>

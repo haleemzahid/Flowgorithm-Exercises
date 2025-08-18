@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="times" type="Integer" array="False" size=""/>
+        <output expression="&quot;How many times should we sing the chorus?&quot;"/>
+        <input variable="times"/>
+        <while expression="times &gt; 0">
+            <output expression="&quot;La la la! 🎶&quot;"/>
+            <assign variable="times" expression="times - 1"/>
+        </while>
+        <output expression="&quot;Great singing!&quot;"/>
+    </body>
+</flowgorithm>

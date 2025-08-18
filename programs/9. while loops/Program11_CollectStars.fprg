@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="stars" type="Integer" array="False" size=""/>
+        <assign variable="stars" expression="0"/>
+        <output expression="&quot;How many stars do you want to collect?&quot;"/>
+        <input variable="stars"/>
+        <while expression="stars &gt; 0">
+            <output expression="&quot;⭐&quot;"/>
+            <assign variable="stars" expression="stars - 1"/>
+        </while>
+        <output expression="&quot;All stars collected! 🌟&quot;"/>
+    </body>
+</flowgorithm>

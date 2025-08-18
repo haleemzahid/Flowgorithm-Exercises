@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="count" type="Integer" array="False" size=""/>
+        <assign variable="count" expression="0"/>
+        <output expression="&quot;How many emojis do you want to see rain?&quot;"/>
+        <input variable="count"/>
+        <while expression="count &gt; 0">
+            <output expression="&quot;🌧️&quot;"/>
+            <assign variable="count" expression="count - 1"/>
+        </while>
+        <output expression="&quot;Emoji rain is over! 🌈&quot;"/>
+    </body>
+</flowgorithm>

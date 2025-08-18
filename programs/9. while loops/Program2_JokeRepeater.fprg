@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="repeat" type="String" array="False" size=""/>
+        <output expression="&quot;Want to hear a joke? Type 'yes' to hear it again!&quot;"/>
+        <output expression="&quot;Why did the computer go to the doctor? Because it had a virus! 🤒&quot;"/>
+        <output expression="&quot;Type 'yes' to hear the joke again, or anything else to stop:&quot;"/>
+        <input variable="repeat"/>
+        <while expression="repeat = 'yes'">
+            <output expression="&quot;Why did the computer go to the doctor? Because it had a virus! 🤒&quot;"/>
+            <output expression="&quot;Type 'yes' to hear the joke again, or anything else to stop:&quot;"/>
+            <input variable="repeat"/>
+        </while>
+        <output expression="&quot;Thanks for laughing! 😂&quot;"/>
+    </body>
+</flowgorithm>

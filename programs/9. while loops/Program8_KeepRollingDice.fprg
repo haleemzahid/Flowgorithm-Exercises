@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="roll" type="Integer" array="False" size=""/>
+        <output expression="&quot;Roll the dice! Enter a number (1-6):&quot;"/>
+        <input variable="roll"/>
+        <while expression="roll != 6">
+            <output expression="&quot;Not a 6! Try again:&quot;"/>
+            <input variable="roll"/>
+        </while>
+        <output expression="&quot;You rolled a 6! 🎲&quot;"/>
+    </body>
+</flowgorithm>

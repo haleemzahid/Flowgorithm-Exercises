@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="sound" type="String" array="False" size=""/>
+        <output expression="&quot;Type an animal sound (type 'stop' to end):&quot;"/>
+        <input variable="sound"/>
+        <while expression="sound != 'stop'">
+            <output expression="&quot;You made the sound: &quot; + sound"/>
+            <input variable="sound"/>
+        </while>
+        <output expression="&quot;Animal sound loop ended!&quot;"/>
+    </body>
+</flowgorithm>

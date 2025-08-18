@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" parameter=""/>
+    <parameters/>
+    <body>
+        <declare name="num" type="Integer" array="False" size=""/>
+        <output expression="&quot;Type a number (0 to stop):&quot;"/>
+        <input variable="num"/>
+        <while expression="num != 0">
+            <output expression="&quot;Counting: &quot; + num"/>
+            <input variable="num"/>
+        </while>
+        <output expression="&quot;Counting finished!&quot;"/>
+    </body>
+</flowgorithm>
