@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="favoriteSong, favoriteArtist, favoriteGenre" type="String" array="False" size="" />
+            <output expression="&quot;What is your favorite song?&quot;" newline="True" />
+            <input variable="favoriteSong" />
+            <output expression="&quot;Who is your favorite artist?&quot;" newline="True" />
+            <input variable="favoriteArtist" />
+            <output expression="&quot;What is your favorite music genre?&quot;" newline="True" />
+            <input variable="favoriteGenre" />
+            <output expression="&quot;Here is the data you provided:&quot;" newline="True" />
+            <output expression="&quot;Favorite Song: &quot; + favoriteSong" newline="True" />
+            <output expression="&quot;Favorite Artist: &quot; + favoriteArtist" newline="True" />
+            <output expression="&quot;Favorite Genre: &quot; + favoriteGenre" newline="True" />
+        </body>
+    </function>
+</flowgorithm>

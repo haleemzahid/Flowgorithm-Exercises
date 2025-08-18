@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="childhoodMemory, favoriteToy, childhoodDream" type="String" array="False" size="" />
+            <output expression="&quot;What is your favorite childhood memory?&quot;" newline="True" />
+            <input variable="childhoodMemory" />
+            <output expression="&quot;What was your favorite toy?&quot;" newline="True" />
+            <input variable="favoriteToy" />
+            <output expression="&quot;What was your childhood dream?&quot;" newline="True" />
+            <input variable="childhoodDream" />
+            <output expression="&quot;Here is the data you provided:&quot;" newline="True" />
+            <output expression="&quot;Childhood Memory: &quot; + childhoodMemory" newline="True" />
+            <output expression="&quot;Favorite Toy: &quot; + favoriteToy" newline="True" />
+            <output expression="&quot;Childhood Dream: &quot; + childhoodDream" newline="True" />
+        </body>
+    </function>
+</flowgorithm>

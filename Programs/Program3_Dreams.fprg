@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="dreamJob, dreamVacation, dreamCar" type="String" array="False" size="" />
+            <output expression="&quot;What is your dream job?&quot;" newline="True" />
+            <input variable="dreamJob" />
+            <output expression="&quot;What is your dream vacation destination?&quot;" newline="True" />
+            <input variable="dreamVacation" />
+            <output expression="&quot;What is your dream car?&quot;" newline="True" />
+            <input variable="dreamCar" />
+            <output expression="&quot;Here is the data you provided:&quot;" newline="True" />
+            <output expression="&quot;Dream Job: &quot; + dreamJob" newline="True" />
+            <output expression="&quot;Dream Vacation: &quot; + dreamVacation" newline="True" />
+            <output expression="&quot;Dream Car: &quot; + dreamCar" newline="True" />
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="hobby, frequency, reason" type="String" array="False" size="" />
+            <output expression="&quot;What is your favorite hobby?&quot;" newline="True" />
+            <input variable="hobby" />
+            <output expression="&quot;How often do you do it?&quot;" newline="True" />
+            <input variable="frequency" />
+            <output expression="&quot;Why do you enjoy it?&quot;" newline="True" />
+            <input variable="reason" />
+            <output expression="&quot;Here is the data you provided:&quot;" newline="True" />
+            <output expression="&quot;Favorite Hobby: &quot; + hobby" newline="True" />
+            <output expression="&quot;Frequency: &quot; + frequency" newline="True" />
+            <output expression="&quot;Reason: &quot; + reason" newline="True" />
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="favoriteDestination, dreamVisit, memorableTrip" type="String" array="False" size="" />
+            <output expression="&quot;What is your favorite travel destination?&quot;" newline="True" />
+            <input variable="favoriteDestination" />
+            <output expression="&quot;Where would you love to visit?&quot;" newline="True" />
+            <input variable="dreamVisit" />
+            <output expression="&quot;What is a memorable trip you had?&quot;" newline="True" />
+            <input variable="memorableTrip" />
+            <output expression="&quot;Here is the data you provided:&quot;" newline="True" />
+            <output expression="&quot;Favorite Destination: &quot; + favoriteDestination" newline="True" />
+            <output expression="&quot;Dream Visit: &quot; + dreamVisit" newline="True" />
+            <output expression="&quot;Memorable Trip: &quot; + memorableTrip" newline="True" />
+        </body>
+    </function>
+</flowgorithm>

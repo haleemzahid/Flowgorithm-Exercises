@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="favoriteSeason, likesRain, favoriteWeatherActivity" type="String" array="False" size="" />
+            <output expression="&quot;What is your favorite season?&quot;" newline="True" />
+            <input variable="favoriteSeason" />
+            <output expression="&quot;Do you like rain?&quot;" newline="True" />
+            <input variable="likesRain" />
+            <output expression="&quot;What is your favorite weather activity?&quot;" newline="True" />
+            <input variable="favoriteWeatherActivity" />
+            <output expression="&quot;Here is the data you provided:&quot;" newline="True" />
+            <output expression="&quot;Favorite Season: &quot; + favoriteSeason" newline="True" />
+            <output expression="&quot;Likes Rain: &quot; + likesRain" newline="True" />
+            <output expression="&quot;Favorite Weather Activity: &quot; + favoriteWeatherActivity" newline="True" />
+        </body>
+    </function>
+</flowgorithm>

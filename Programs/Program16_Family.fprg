@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="siblingsCount, favoriteFamilyTradition, favoriteFamilyMember" type="String" array="False" size="" />
+            <output expression="&quot;How many siblings do you have?&quot;" newline="True" />
+            <input variable="siblingsCount" />
+            <output expression="&quot;What is your favorite family tradition?&quot;" newline="True" />
+            <input variable="favoriteFamilyTradition" />
+            <output expression="&quot;Who is your favorite family member?&quot;" newline="True" />
+            <input variable="favoriteFamilyMember" />
+            <output expression="&quot;Here is the data you provided:&quot;" newline="True" />
+            <output expression="&quot;Siblings Count: &quot; + siblingsCount" newline="True" />
+            <output expression="&quot;Favorite Family Tradition: &quot; + favoriteFamilyTradition" newline="True" />
+            <output expression="&quot;Favorite Family Member: &quot; + favoriteFamilyMember" newline="True" />
+        </body>
+    </function>
+</flowgorithm>

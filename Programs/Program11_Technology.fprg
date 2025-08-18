@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="favoriteGadget, favoriteApp, favoriteWebsite" type="String" array="False" size="" />
+            <output expression="&quot;What is your favorite gadget?&quot;" newline="True" />
+            <input variable="favoriteGadget" />
+            <output expression="&quot;What is your favorite app?&quot;" newline="True" />
+            <input variable="favoriteApp" />
+            <output expression="&quot;What is your favorite website?&quot;" newline="True" />
+            <input variable="favoriteWebsite" />
+            <output expression="&quot;Here is the data you provided:&quot;" newline="True" />
+            <output expression="&quot;Favorite Gadget: &quot; + favoriteGadget" newline="True" />
+            <output expression="&quot;Favorite App: &quot; + favoriteApp" newline="True" />
+            <output expression="&quot;Favorite Website: &quot; + favoriteWebsite" newline="True" />
+        </body>
+    </function>
+</flowgorithm>

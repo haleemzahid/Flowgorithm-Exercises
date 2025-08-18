@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="favoriteStore, favoriteBrand, lastPurchase" type="String" array="False" size="" />
+            <output expression="&quot;What is your favorite store?&quot;" newline="True" />
+            <input variable="favoriteStore" />
+            <output expression="&quot;What is your favorite brand?&quot;" newline="True" />
+            <input variable="favoriteBrand" />
+            <output expression="&quot;What was the last thing you bought?&quot;" newline="True" />
+            <input variable="lastPurchase" />
+            <output expression="&quot;Here is the data you provided:&quot;" newline="True" />
+            <output expression="&quot;Favorite Store: &quot; + favoriteStore" newline="True" />
+            <output expression="&quot;Favorite Brand: &quot; + favoriteBrand" newline="True" />
+            <output expression="&quot;Last Purchase: &quot; + lastPurchase" newline="True" />
+        </body>
+    </function>
+</flowgorithm>

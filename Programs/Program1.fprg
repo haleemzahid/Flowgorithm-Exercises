@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="name, age, favoriteColor" type="String" array="False" size="" />
+            <output expression="&quot;What is your name?&quot;" newline="True" />
+            <input variable="name" />
+            <output expression="&quot;What is your age?&quot;" newline="True" />
+            <input variable="age" />
+            <output expression="&quot;What is your favorite color?&quot;" newline="True" />
+            <input variable="favoriteColor" />
+            <output expression="&quot;Here is the data you provided:&quot;" newline="True" />
+            <output expression="&quot;Name: &quot; + name" newline="True" />
+            <output expression="&quot;Age: &quot; + age" newline="True" />
+            <output expression="&quot;Favorite Color: &quot; + favoriteColor" newline="True" />
+        </body>
+    </function>
+</flowgorithm>

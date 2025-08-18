@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <function name="Main" type="None" variable="" variable2="">
+        <parameters />
+        <body>
+            <declare name="favoriteSubject, leastFavoriteSubject, favoriteTeacher" type="String" array="False" size="" />
+            <output expression="&quot;What is your favorite subject?&quot;" newline="True" />
+            <input variable="favoriteSubject" />
+            <output expression="&quot;What is your least favorite subject?&quot;" newline="True" />
+            <input variable="leastFavoriteSubject" />
+            <output expression="&quot;Who is your favorite teacher?&quot;" newline="True" />
+            <input variable="favoriteTeacher" />
+            <output expression="&quot;Here is the data you provided:&quot;" newline="True" />
+            <output expression="&quot;Favorite Subject: &quot; + favoriteSubject" newline="True" />
+            <output expression="&quot;Least Favorite Subject: &quot; + leastFavoriteSubject" newline="True" />
+            <output expression="&quot;Favorite Teacher: &quot; + favoriteTeacher" newline="True" />
+        </body>
+    </function>
+</flowgorithm>
