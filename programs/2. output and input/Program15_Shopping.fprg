@@ -11,9 +11,9 @@
             <output expression="&quot;What was the last thing you bought?&quot;" newline="True" />
             <input variable="lastPurchase" />
             <output expression="&quot;Here is the data you provided:&quot;" newline="True" />
-            <output expression="&quot;Favorite Store: &quot; + favoriteStore" newline="True" />
-            <output expression="&quot;Favorite Brand: &quot; + favoriteBrand" newline="True" />
-            <output expression="&quot;Last Purchase: &quot; + lastPurchase" newline="True" />
+            <output expression="&quot;Favorite Store: &quot; & favoriteStore" newline="True" />
+            <output expression="&quot;Favorite Brand: &quot; & favoriteBrand" newline="True" />
+            <output expression="&quot;Last Purchase: &quot; & lastPurchase" newline="True" />
         </body>
     </function>
 </flowgorithm>

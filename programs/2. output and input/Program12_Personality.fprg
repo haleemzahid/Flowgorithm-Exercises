@@ -11,9 +11,9 @@
             <output expression="&quot;What is your biggest fear?&quot;" newline="True" />
             <input variable="biggestFear" />
             <output expression="&quot;Here is the data you provided:&quot;" newline="True" />
-            <output expression="&quot;Introvert or Extrovert: &quot; + introvertOrExtrovert" newline="True" />
-            <output expression="&quot;Best Quality: &quot; + bestQuality" newline="True" />
-            <output expression="&quot;Biggest Fear: &quot; + biggestFear" newline="True" />
+            <output expression="&quot;Introvert or Extrovert: &quot; & introvertOrExtrovert" newline="True" />
+            <output expression="&quot;Best Quality: &quot; & bestQuality" newline="True" />
+            <output expression="&quot;Biggest Fear: &quot; & biggestFear" newline="True" />
         </body>
     </function>
 </flowgorithm>

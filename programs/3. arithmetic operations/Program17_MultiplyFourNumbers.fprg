@@ -1,13 +1,24 @@
 <?xml version="1.0"?>
-<flowgorithm fileversion="2.11">
-    <main>
-        <declare name="a, b, c, d, result" type="Integer, Integer, Integer, Integer, Integer" array="False, False, False, False, False" size=""/>
-        <output expression="&quot;Enter four numbers (a, b, c, d):&quot;"/>
-        <input variable="a"/>
-        <input variable="b"/>
-        <input variable="c"/>
-        <input variable="d"/>
-        <assign variable="result" expression="a * b * c * d"/>
-        <output expression="&quot;Product of all four numbers is: &quot; + result"/>
-    </main>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Program17_MultiplyFourNumbers"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-24 07:27:03 PM"/>
+        <attribute name="created" value="c2hhaGk7SEFMRUVNOzIwMjUtMDgtMjQ7MDc6MjY6MDMgUE07MjIzOA=="/>
+        <attribute name="edited" value="c2hhaGk7SEFMRUVNOzIwMjUtMDgtMjQ7MDc6Mjc6MDMgUE07MjsyMzQ4"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, c, d, result" type="Integer" array="False" size=""/>
+            <output expression="&quot;Enter four numbers (a, b, c, d):&quot;" newline="True"/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <input variable="c"/>
+            <input variable="d"/>
+            <assign variable="result" expression="a * b * c * d"/>
+            <output expression="&quot;Product of all four numbers is: &quot; &amp; result" newline="True"/>
+        </body>
+    </function>
 </flowgorithm>

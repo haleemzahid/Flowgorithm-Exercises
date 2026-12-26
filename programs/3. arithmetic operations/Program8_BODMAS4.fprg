@@ -1,12 +1,23 @@
 <?xml version="1.0"?>
-<flowgorithm fileversion="2.11">
-    <main>
-        <declare name="a, b, c, result" type="Integer, Integer, Integer, Integer" array="False, False, False, False" size=""/>
-        <output expression="&quot;Enter three numbers (a, b, c):&quot;"/>
-        <input variable="a"/>
-        <input variable="b"/>
-        <input variable="c"/>
-        <assign variable="result" expression="a * (b - c)"/>
-        <output expression="&quot;Result of a * (b - c) is: &quot; + result"/>
-    </main>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Program8_BODMAS4"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-24 07:27:03 PM"/>
+        <attribute name="created" value="c2hhaGk7SEFMRUVNOzIwMjUtMDgtMjQ7MDc6MjY6MDMgUE07MjIzOA=="/>
+        <attribute name="edited" value="c2hhaGk7SEFMRUVNOzIwMjUtMDgtMjQ7MDc6Mjc6MDMgUE07MjsyMzQ4"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, c, result" type="Integer" array="False" size=""/>
+            <output expression="&quot;Enter three numbers (a, b, c):&quot;" newline="True"/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <input variable="c"/>
+            <assign variable="result" expression="a * (b - c)"/>
+            <output expression="&quot;Result of a * (b - c) is: &quot; &amp; result" newline="True"/>
+        </body>
+    </function>
 </flowgorithm>

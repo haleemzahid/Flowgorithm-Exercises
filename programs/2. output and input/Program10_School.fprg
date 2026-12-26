@@ -11,9 +11,9 @@
             <output expression="&quot;Who is your favorite teacher?&quot;" newline="True" />
             <input variable="favoriteTeacher" />
             <output expression="&quot;Here is the data you provided:&quot;" newline="True" />
-            <output expression="&quot;Favorite Subject: &quot; + favoriteSubject" newline="True" />
-            <output expression="&quot;Least Favorite Subject: &quot; + leastFavoriteSubject" newline="True" />
-            <output expression="&quot;Favorite Teacher: &quot; + favoriteTeacher" newline="True" />
+            <output expression="&quot;Favorite Subject: &quot; & favoriteSubject" newline="True" />
+            <output expression="&quot;Least Favorite Subject: &quot; & leastFavoriteSubject" newline="True" />
+            <output expression="&quot;Favorite Teacher: &quot; & favoriteTeacher" newline="True" />
         </body>
     </function>
 </flowgorithm>

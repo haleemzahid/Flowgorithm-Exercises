@@ -11,9 +11,9 @@
             <output expression="&quot;What was the last book you read?&quot;" newline="True" />
             <input variable="lastBookRead" />
             <output expression="&quot;Here is the data you provided:&quot;" newline="True" />
-            <output expression="&quot;Favorite Author: &quot; + favoriteAuthor" newline="True" />
-            <output expression="&quot;Favorite Genre: &quot; + favoriteGenre" newline="True" />
-            <output expression="&quot;Last Book Read: &quot; + lastBookRead" newline="True" />
+            <output expression="&quot;Favorite Author: &quot; & favoriteAuthor" newline="True" />
+            <output expression="&quot;Favorite Genre: &quot; & favoriteGenre" newline="True" />
+            <output expression="&quot;Last Book Read: &quot; & lastBookRead" newline="True" />
         </body>
     </function>
 </flowgorithm>

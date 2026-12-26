@@ -1,19 +1,27 @@
 <?xml version="1.0"?>
-<flowgorithm fileversion="2.11">
-    <function name="Main" type="None" variable="" variable2="">
-        <parameters />
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Program4_Favorites"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-24 05:16:35 PM"/>
+        <attribute name="created" value="c2hhaGk7SEFMRUVNOzIwMjUtMDgtMjQ7MDU6MTM6MDEgUE07MjIzMA=="/>
+        <attribute name="edited" value="c2hhaGk7SEFMRUVNOzIwMjUtMDgtMjQ7MDU6MTY6MzUgUE07MTsyMzQ4"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
         <body>
-            <declare name="favoriteFood, favoriteMovie, favoriteBook" type="String" array="False" size="" />
-            <output expression="&quot;What is your favorite food?&quot;" newline="True" />
-            <input variable="favoriteFood" />
-            <output expression="&quot;What is your favorite movie?&quot;" newline="True" />
-            <input variable="favoriteMovie" />
-            <output expression="&quot;What is your favorite book?&quot;" newline="True" />
-            <input variable="favoriteBook" />
-            <output expression="&quot;Here is the data you provided:&quot;" newline="True" />
-            <output expression="&quot;Favorite Food: &quot; + favoriteFood" newline="True" />
-            <output expression="&quot;Favorite Movie: &quot; + favoriteMovie" newline="True" />
-            <output expression="&quot;Favorite Book: &quot; + favoriteBook" newline="True" />
+            <declare name="favoriteFood, favoriteMovie, favoriteBook" type="String" array="False" size=""/>
+            <output expression="&quot;What is your favorite food?&quot;" newline="True"/>
+            <input variable="favoriteFood"/>
+            <output expression="&quot;What is your favorite movie?&quot;" newline="True"/>
+            <input variable="favoriteMovie"/>
+            <output expression="&quot;What is your favorite book?&quot;" newline="True"/>
+            <input variable="favoriteBook"/>
+            <output expression="&quot;Here is the data you provided:&quot;" newline="True"/>
+            <output expression="&quot;Favorite Food: &quot; &amp; favoriteFood" newline="True"/>
+            <output expression="&quot;Favorite Movie: &quot; &amp; favoriteMovie" newline="True"/>
+            <output expression="&quot;Favorite Book: &quot; &amp; favoriteBook" newline="True"/>
         </body>
     </function>
 </flowgorithm>

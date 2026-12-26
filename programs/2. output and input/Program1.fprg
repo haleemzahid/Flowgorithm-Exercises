@@ -11,9 +11,9 @@
             <output expression="&quot;What is your favorite color?&quot;" newline="True" />
             <input variable="favoriteColor" />
             <output expression="&quot;Here is the data you provided:&quot;" newline="True" />
-            <output expression="&quot;Name: &quot; + name" newline="True" />
-            <output expression="&quot;Age: &quot; + age" newline="True" />
-            <output expression="&quot;Favorite Color: &quot; + favoriteColor" newline="True" />
+            <output expression="&quot;Name: &quot; & name" newline="True" />
+            <output expression="&quot;Age: &quot; & age" newline="True" />
+            <output expression="&quot;Favorite Color: &quot; & favoriteColor" newline="True" />
         </body>
     </function>
 </flowgorithm>

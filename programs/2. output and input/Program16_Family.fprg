@@ -11,9 +11,9 @@
             <output expression="&quot;Who is your favorite family member?&quot;" newline="True" />
             <input variable="favoriteFamilyMember" />
             <output expression="&quot;Here is the data you provided:&quot;" newline="True" />
-            <output expression="&quot;Siblings Count: &quot; + siblingsCount" newline="True" />
-            <output expression="&quot;Favorite Family Tradition: &quot; + favoriteFamilyTradition" newline="True" />
-            <output expression="&quot;Favorite Family Member: &quot; + favoriteFamilyMember" newline="True" />
+            <output expression="&quot;Siblings Count: &quot; & siblingsCount" newline="True" />
+            <output expression="&quot;Favorite Family Tradition: &quot; & favoriteFamilyTradition" newline="True" />
+            <output expression="&quot;Favorite Family Member: &quot; & favoriteFamilyMember" newline="True" />
         </body>
     </function>
 </flowgorithm>

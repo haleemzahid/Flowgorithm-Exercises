@@ -1,19 +1,31 @@
 <?xml version="1.0"?>
-<flowgorithm fileversion="2.11">
-    <main>
-        <declare name="a, b, quotient" type="Integer, Integer, Real" array="False, False, False" size=""/>
-        <output expression="&quot;Enter numerator:&quot;"/>
-        <input variable="a"/>
-        <output expression="&quot;Enter denominator:&quot;"/>
-        <input variable="b"/>
-        <if expression="b != 0">
-            <then>
-                <assign variable="quotient" expression="a / b"/>
-                <output expression="&quot;Quotient is: &quot; + quotient"/>
-            </then>
-            <else>
-                <output expression="&quot;Cannot divide by zero!&quot;"/>
-            </else>
-        </if>
-    </main>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Program4_SimpleDivision"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-24 07:27:03 PM"/>
+        <attribute name="created" value="c2hhaGk7SEFMRUVNOzIwMjUtMDgtMjQ7MDc6MjY6MDMgUE07MjIzOA=="/>
+        <attribute name="edited" value="c2hhaGk7SEFMRUVNOzIwMjUtMDgtMjQ7MDc6Mjc6MDMgUE07MjsyMzQ4"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b" type="Integer" array="False" size=""/>
+            <declare name="quotient" type="Real" array="False" size=""/>
+            <output expression="&quot;Enter numerator:&quot;" newline="True"/>
+            <input variable="a"/>
+            <output expression="&quot;Enter denominator:&quot;" newline="True"/>
+            <input variable="b"/>
+            <if expression="b != 0">
+                <then>
+                    <assign variable="quotient" expression="a / b"/>
+                    <output expression="&quot;Quotient is: &quot; &amp; quotient" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Cannot divide by zero!&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
 </flowgorithm>

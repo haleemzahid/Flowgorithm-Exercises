@@ -11,9 +11,9 @@
             <output expression="&quot;What was your childhood dream?&quot;" newline="True" />
             <input variable="childhoodDream" />
             <output expression="&quot;Here is the data you provided:&quot;" newline="True" />
-            <output expression="&quot;Childhood Memory: &quot; + childhoodMemory" newline="True" />
-            <output expression="&quot;Favorite Toy: &quot; + favoriteToy" newline="True" />
-            <output expression="&quot;Childhood Dream: &quot; + childhoodDream" newline="True" />
+            <output expression="&quot;Childhood Memory: &quot; & childhoodMemory" newline="True" />
+            <output expression="&quot;Favorite Toy: &quot; & favoriteToy" newline="True" />
+            <output expression="&quot;Childhood Dream: &quot; & childhoodDream" newline="True" />
         </body>
     </function>
 </flowgorithm>

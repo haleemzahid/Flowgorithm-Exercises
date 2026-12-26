@@ -1,12 +1,23 @@
 <?xml version="1.0"?>
-<flowgorithm fileversion="2.11">
-    <main>
-        <declare name="a, b, difference" type="Integer, Integer, Integer" array="False, False, False" size=""/>
-        <output expression="&quot;Enter first number:&quot;"/>
-        <input variable="a"/>
-        <output expression="&quot;Enter second number:&quot;"/>
-        <input variable="b"/>
-        <assign variable="difference" expression="a - b"/>
-        <output expression="&quot;Difference is: &quot; + difference"/>
-    </main>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Program3_SimpleSubtraction"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-24 07:27:03 PM"/>
+        <attribute name="created" value="c2hhaGk7SEFMRUVNOzIwMjUtMDgtMjQ7MDc6MjY6MDMgUE07MjIzOA=="/>
+        <attribute name="edited" value="c2hhaGk7SEFMRUVNOzIwMjUtMDgtMjQ7MDc6Mjc6MDMgUE07MjsyMzQ4"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, difference" type="Integer" array="False" size=""/>
+            <output expression="&quot;Enter first number:&quot;" newline="True"/>
+            <input variable="a"/>
+            <output expression="&quot;Enter second number:&quot;" newline="True"/>
+            <input variable="b"/>
+            <assign variable="difference" expression="a - b"/>
+            <output expression="&quot;Difference is: &quot; &amp; difference" newline="True"/>
+        </body>
+    </function>
 </flowgorithm>

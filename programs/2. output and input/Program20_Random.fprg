@@ -11,9 +11,9 @@
             <output expression="&quot;What is your favorite quote?&quot;" newline="True" />
             <input variable="favoriteQuote" />
             <output expression="&quot;Here is the data you provided:&quot;" newline="True" />
-            <output expression="&quot;Fun Fact: &quot; + funFact" newline="True" />
-            <output expression="&quot;Lucky Number: &quot; + luckyNumber" newline="True" />
-            <output expression="&quot;Favorite Quote: &quot; + favoriteQuote" newline="True" />
+            <output expression="&quot;Fun Fact: &quot; & funFact" newline="True" />
+            <output expression="&quot;Lucky Number: &quot; & luckyNumber" newline="True" />
+            <output expression="&quot;Favorite Quote: &quot; & favoriteQuote" newline="True" />
         </body>
     </function>
 </flowgorithm>

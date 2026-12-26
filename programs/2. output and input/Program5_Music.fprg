@@ -11,9 +11,9 @@
             <output expression="&quot;What is your favorite music genre?&quot;" newline="True" />
             <input variable="favoriteGenre" />
             <output expression="&quot;Here is the data you provided:&quot;" newline="True" />
-            <output expression="&quot;Favorite Song: &quot; + favoriteSong" newline="True" />
-            <output expression="&quot;Favorite Artist: &quot; + favoriteArtist" newline="True" />
-            <output expression="&quot;Favorite Genre: &quot; + favoriteGenre" newline="True" />
+            <output expression="&quot;Favorite Song: &quot; & favoriteSong" newline="True" />
+            <output expression="&quot;Favorite Artist: &quot; & favoriteArtist" newline="True" />
+            <output expression="&quot;Favorite Genre: &quot; & favoriteGenre" newline="True" />
         </body>
     </function>
 </flowgorithm>

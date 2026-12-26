@@ -11,9 +11,9 @@
             <output expression="&quot;Why do you enjoy it?&quot;" newline="True" />
             <input variable="reason" />
             <output expression="&quot;Here is the data you provided:&quot;" newline="True" />
-            <output expression="&quot;Favorite Hobby: &quot; + hobby" newline="True" />
-            <output expression="&quot;Frequency: &quot; + frequency" newline="True" />
-            <output expression="&quot;Reason: &quot; + reason" newline="True" />
+            <output expression="&quot;Favorite Hobby: &quot; & hobby" newline="True" />
+            <output expression="&quot;Frequency: &quot; & frequency" newline="True" />
+            <output expression="&quot;Reason: &quot; & reason" newline="True" />
         </body>
     </function>
 </flowgorithm>
